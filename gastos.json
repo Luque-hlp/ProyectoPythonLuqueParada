@@ -1,0 +1,20 @@
+[
+    {
+        "fecha": "2026-01-22",
+        "categoria": "comida",
+        "monto": 10.0,
+        "descripcion": "Hamburgesa"
+    },
+    {
+        "fecha": "2026-01-22",
+        "categoria": "transporte",
+        "monto": 20.0,
+        "descripcion": "me fui en bus"
+    },
+    {
+        "fecha": "2026-01-22",
+        "categoria": "salud",
+        "monto": 900.0,
+        "descripcion": "Fractura de rodilla"
+    }
+]
